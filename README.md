@@ -1,6 +1,6 @@
 # US case law: the United States Court of Appeals for the District of Columbia Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the District of Columbia Circuit, United States, which global-law reads at `united-states/cadc/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the District of Columbia Circuit, United States, which global-law reads at `united-states/federal/cadc/caselaw/`.
 
 Every published opinion of the United States Court of Appeals for the District of Columbia Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 25,267 decisions from 1919-05-05 to the end of the source.
